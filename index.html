@@ -206,6 +206,7 @@ footer{background:var(--g);color:#9fc7bb;font-size:14px;border-top:1px solid #0b
 const apps=[
  {n:"Roamiyo",t:"Travel planning app",live:"Live on Play Store & App Store",d:"Trip planning, itineraries and travel documents in one app. I built itinerary flows on REST APIs, a custom budget slider, airline filters and document upload.",c:["React Native","REST APIs","Forms"],u:"https://roamwithroamiyo.com/"},
  {n:"GateVue",t:"Visitor management app",live:"Live on Play Store & App Store",d:"Registers and manages visitors at the gate. I built the registration flow with validation, in-app photo capture and backend sync.",c:["React Native","Camera","Sync"],u:"https://emmveegatevue.com"},
+ {n:"Tarangam",t:"Telugu radio app · personal project",live:"Live web app · Android & iOS builds",d:"A Telugu-first radio app with 78 live stations: Akashvani, FM Rainbow, devotional and music. I built HLS streaming, presets, sleep timer, alarm, recording, car mode, lock-screen controls, an Android home-screen widget and Android Auto support.",c:["React","TypeScript","Capacitor","HLS"],u:"https://naniradio.netlify.app",g:"https://github.com/AnjaneyuluReddy64/tarangam-radio"},
  {n:"EmmSync",t:"Service desk web app",live:"Web app",d:"Raise, track and resolve support tickets. I'm building ticket workflows and a feature that detects the nearest office on the ticket form.",c:["Web","Location"],u:""},
  {n:"SmartMx",t:"Hospital management app",live:"",d:"Patient–doctor assignment, admin workflows and secure record handling, with responsive screens for each user role.",c:["React Native","REST APIs"],u:""},
  {n:"BloodBank",t:"Donor & hospital app",live:"",d:"Connects blood donors with hospitals, with admin-controlled tracking of donors, hospitals and assignments.",c:["React Native","REST APIs"],u:""}
@@ -222,6 +223,7 @@ document.getElementById("applist").innerHTML=apps.map(a=>'<article class="app">'
  '<h3>'+esc(a.n)+'</h3><div style="font-weight:600">'+esc(a.t)+'</div><p>'+esc(a.d)+'</p>'+
  '<div class="chips">'+a.c.map(x=>'<span class="chip">'+esc(x)+'</span>').join('')+'</div>'+
  (a.u?'<a class="go" href="'+a.u+'">Visit website →</a>':'')+
+ (a.g?'<a class="go" href="'+a.g+'">View code on GitHub →</a>':'')+
  '</article>').join('');
 document.getElementById("skilllist").innerHTML=skills.map(([h,l])=>'<div><h3>'+esc(h)+'</h3><ul>'+l.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>').join('');
 }
